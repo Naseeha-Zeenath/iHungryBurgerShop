@@ -29,10 +29,7 @@ class iHungryHome extends JFrame{
 		titleLabel.setHorizontalAlignment(JLabel.CENTER);
 		titleLabel.setForeground(Color.RED);
 		add("North",titleLabel);
-		
 
-		
-	
 		JPanel panel = new JPanel();
 
 		panel.setLayout(new GridBagLayout());
@@ -108,6 +105,56 @@ class PlaceOrder extends JFrame{
 		setTitle(title);
 		setSize(450,300);
 		setDefaultCloseOperation(JFrame.DISPOSE_ON_CLOSE);
+		setLocationRelativeTo(null); 
+		
+		JLabel titleLabel=new JLabel("Place Order");
+		titleLabel.setFont(new Font("Serif", Font.ITALIC, 30));
+		titleLabel.setHorizontalAlignment(JLabel.CENTER);
+		titleLabel.setBackground(Color.YELLOW);
+		titleLabel.setOpaque(true); 
+		add("North",titleLabel);
+		
+		JPanel rightPanel = new JPanel(new GridLayout(5,2));
+		
+		JLabel textOrderId =new JLabel("Order Id : ");
+		rightPanel.add(textOrderId);
+		JLabel inputOrderId =new JLabel("001");
+		rightPanel.add(inputOrderId);
+		
+		JLabel textCustomerId =new JLabel("Customer Id : ");
+		JPanel textCustomerIdPanel = new JPanel (new FlowLayout(FlowLayout.LEFT));
+		textCustomerIdPanel.add(textCustomerId);
+		rightPanel.add(textCustomerIdPanel);
+		
+		JTextField  inputCustomerId = new JTextField(5);
+		JPanel inputCustomerIdPanel = new JPanel (new FlowLayout(FlowLayout.LEFT));
+		inputCustomerIdPanel.add(inputCustomerId);
+		rightPanel.add(inputCustomerIdPanel);
+		
+		
+		JLabel textLine =new JLabel(" ______________");
+		rightPanel.add(textLine);
+		JLabel textLine2 =new JLabel("__________ ");
+		rightPanel.add(textLine2);
+	
+		
+		JLabel txtQty =new JLabel("Burger QTY : ");
+		JPanel txtQtyPanel = new JPanel (new FlowLayout(FlowLayout.LEFT));
+		txtQtyPanel.add(txtQty);
+		rightPanel.add(txtQtyPanel);
+		
+		JTextField  iputQty = new JTextField(2);
+		JPanel iputQtyPanel = new JPanel (new FlowLayout(FlowLayout.LEFT));
+		iputQtyPanel.add(iputQty);
+		rightPanel.add(iputQtyPanel);
+		
+		JLabel textOrderStatus =new JLabel("Order Status : ");
+		rightPanel.add(textOrderStatus);
+		JLabel inputOrderStatus =new JLabel("Pending......");
+		rightPanel.add(inputOrderStatus);
+		
+		add("West",rightPanel);
+
 	}
 }
 
